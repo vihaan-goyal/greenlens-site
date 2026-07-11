@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Greenlens</title>
+  <meta name="description" content="Look up a cosmetics product and see what every public rating source says about it, where they disagree, and an overall score you weight yourself." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F7F8F6; --card: #FFFFFF; --card-2: #F3F5F1;
+      --ink: #1B1F1A; --ink-2: #5C635A; --ink-3: #98A094;
+      --line: #E6E9E3; --accent: #45805A; --accent-deep: #2F6244;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font-family: 'Instrument Sans', system-ui, sans-serif; line-height: 1.6;
+    }
+    main { max-width: 640px; margin: 0 auto; padding: 64px 24px 48px; }
+    .wordmark { font-size: 26px; font-weight: 600; letter-spacing: -0.01em; margin: 0 0 4px; }
+    .wordmark span { color: var(--accent-deep); }
+    .tag {
+      font-size: 10px; font-weight: 600; letter-spacing: 0.22em;
+      text-transform: uppercase; color: var(--ink-3); margin: 0 0 32px;
+    }
+    h2 { font-size: 20px; font-weight: 600; margin: 0 0 12px; letter-spacing: -0.01em; }
+    p { margin: 0 0 16px; color: var(--ink-2); font-size: 15px; }
+    .card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+      padding: 24px 28px; margin-bottom: 16px;
+      box-shadow: 0 1px 2px rgba(27,31,26,0.04), 0 8px 24px -12px rgba(27,31,26,0.08);
+    }
+    .notice {
+      background: var(--card-2); border: 1px solid var(--line); border-radius: 14px;
+      padding: 16px 20px; margin-bottom: 16px; font-size: 13.5px; color: var(--ink-2);
+    }
+    .notice b { color: var(--ink); font-weight: 600; }
+    a.btn {
+      display: inline-block; padding: 11px 18px; border-radius: 12px;
+      background: var(--accent-deep); color: #fff; text-decoration: none;
+      font-size: 14px; font-weight: 600;
+    }
+    a.btn:hover { opacity: 0.9; }
+    a { color: var(--accent-deep); }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
+      font-size: 12.5px; color: var(--ink-3); }
+    footer a { color: var(--ink-2); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 class="wordmark"><span>G</span>reenlens</h1>
+    <p class="tag">Every rater, side by side</p>
+
+    <div class="card">
+      <h2>See what every rating source actually says</h2>
+      <p>
+        Look up a cosmetics product and see what every public rating source says
+        about it, where those sources disagree and who funds each one, and an
+        overall score whose weighting you control. We never blend conflicting
+        opinions into one number behind your back.
+      </p>
+      <a class="btn" href="https://chromewebstore.google.com/detail/greenlens/gcfnlabckkfmagfjapfpppkpiadiignp">
+        Get the Chrome extension
+      </a>
+    </div>
+
+    <div class="notice">
+      <b>Heads up:</b> our full web app at usegreenlens.com is temporarily offline
+      and will be back in early August. The extension keeps working in the meantime
+      using its built-in catalog.
+    </div>
+
+    <footer>
+      <a href="./privacy/">Privacy policy</a> &nbsp;·&nbsp;
+      <a href="mailto:vihaan.goyal1512@gmail.com">Contact</a>
+    </footer>
+  </main>
+</body>
+</html>
